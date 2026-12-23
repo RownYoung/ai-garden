@@ -1,0 +1,7 @@
+name = "ai-garden"
+pages_build_output_dir = "dist"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "ai-garden-db"
+database_id = "cea229f0-982a-47c2-b0cb-752aba69b0b6"
